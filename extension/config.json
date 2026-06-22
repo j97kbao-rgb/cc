@@ -1,0 +1,8 @@
+{
+  "API_KEY": "7bfb1d439a1c29638a616953968adf93c9d7e95a",
+  "API_URL": "http://solver.shopcloneroblox.com:5005/",
+  "autoOpen": true,
+  "autoSolve": true,
+  "enabled": true,
+  "solveDelayTime": 1000
+}
